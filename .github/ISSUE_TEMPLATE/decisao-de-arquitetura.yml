@@ -1,0 +1,30 @@
+name: Decisão de arquitetura
+description: Uma decisão técnica que precisa ser discutida e, depois, registrada como ADR.
+title: "[ADR] "
+labels: ["arquitetura"]
+body:
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Qual problema exige uma decisão? Quais restrições existem?
+    validations:
+      required: true
+  - type: textarea
+    id: opcoes
+    attributes:
+      label: Opções em análise
+      description: Liste as alternativas com prós e contras.
+      placeholder: |
+        - Opção A: ... (prós / contras)
+        - Opção B: ... (prós / contras)
+    validations:
+      required: true
+  - type: textarea
+    id: recomendacao
+    attributes:
+      label: Recomendação
+      description: Qual opção você tende a escolher, e por quê?
+  - type: markdown
+    attributes:
+      value: Quando a decisão for tomada, registre-a em `docs/adr/` a partir do `template.md` e feche esta issue apontando para o ADR.

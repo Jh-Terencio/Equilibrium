@@ -1,0 +1,46 @@
+name: Funcionalidade
+description: Proponha uma funcionalidade nova ou uma melhoria.
+title: "[Feature] "
+labels: ["funcionalidade"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: Qual necessidade ou dor esta funcionalidade resolve?
+      placeholder: Hoje eu preciso somar as metas na mão para saber quanto tenho em renda variável exterior.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Como a funcionalidade deveria funcionar, do ponto de vista de quem usa?
+    validations:
+      required: true
+  - type: dropdown
+    id: modulo
+    attributes:
+      label: Módulo
+      options:
+        - Alocação
+        - Carteira
+        - Dados de Mercado
+        - Rentabilidade
+        - Front-end
+        - Infraestrutura
+        - Não sei
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de aceite
+      description: Como saber que está pronto? Um item por linha.
+      placeholder: |
+        - [ ] Dado que ... quando ... então ...
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas técnicas
+      description: Ideias de implementação, ADRs relacionados ou dúvidas em aberto.

@@ -1,0 +1,39 @@
+name: Bug
+description: Algo não funciona como deveria.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: Descreva o comportamento errado.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que era esperado
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abrir a tela de alocação
+        2. Mudar a meta de Ações para 55%
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      placeholder: Local, produção, navegador...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs ou prints
+      description: Não cole chaves de API, connection strings nem dados reais da carteira.
+      render: text
