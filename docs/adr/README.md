@@ -20,5 +20,6 @@ Um ADR registra **uma** decisão importante: o contexto em que foi tomada, o que
 | [0005](0005-hospedagem-azure-container-apps.md) | Hospedagem no Azure Container Apps e Static Web Apps | Aceito |
 | [0006](0006-coleta-de-cotacoes-em-job-agendado.md) | Coleta de cotações em job agendado, separada da API | Aceito |
 | [0007](0007-soma-dos-filhos-diferente-de-100.md) | Soma dos filhos diferente de 100% é permitida, com aviso | Aceito |
+| [0008](0008-historico-recalculado-ao-mover-ativo.md) | Histórico recalculado com a categoria atual ao mover um ativo | Aceito |
 
 Formato inspirado no texto original de Michael Nygard, [Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions).
