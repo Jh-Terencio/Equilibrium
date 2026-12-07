@@ -123,6 +123,7 @@ As decisões importantes ficam registradas como **ADRs** (Architecture Decision 
 | [0004](docs/adr/0004-stack-dotnet-react-azure-sql.md) | Stack: .NET 10, React com TypeScript e Azure SQL |
 | [0005](docs/adr/0005-hospedagem-azure-container-apps.md) | Hospedagem no Azure Container Apps e Static Web Apps |
 | [0006](docs/adr/0006-coleta-de-cotacoes-em-job-agendado.md) | Coleta de cotações em job agendado, separada da API |
+| [0007](docs/adr/0007-soma-dos-filhos-diferente-de-100.md) | Soma dos filhos diferente de 100% é permitida, com aviso |
 
 ## Aviso
 
